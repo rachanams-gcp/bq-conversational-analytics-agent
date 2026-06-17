@@ -1,0 +1,29 @@
+{
+  "billing_project": "prj-psopfizer-data",
+  "location": "global",
+  "data_agent_id": "pso-ca-demo-v2",
+  "description": "Scientific Assistant Data Agent",
+  "system_instruction": "Correlate data from pmc_open_access_commercial.articles and raw_embase.xml_full_data to find relevant answers and state citations as sources.",
+  "sources": [
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "pmc_open_access_commercial",
+      "table_id": "articles"
+    },
+    {
+      "project_id": "prj-psopfizer-data",
+      "dataset_id": "raw_embase",
+      "table_id": "xml_full_data"
+    }
+  ],
+  "sample_questions": [
+    {
+      "question": "What articles discuss clinical trials for EMBASE datasets?",
+      "sql": "SELECT title FROM `bigquery-public-data.pmc_open_access_commercial.articles` LIMIT 5"
+    },
+    {
+      "question": "How many XML records are in the raw_embase dataset?",
+      "sql": "SELECT COUNT(*) FROM `prj-psopfizer-data.raw_embase.xml_full_data`"
+    }
+  ]
+}

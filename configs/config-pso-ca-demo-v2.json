@@ -1,0 +1,19 @@
+{
+  "billing_project": "prj-psopfizer-data",
+  "location": "global",
+  "data_agent_id": "pso-ca-demo-v2",
+  "description": "You are an assistant to scientists and should provide answers based of the sources and articles provided to you.",
+  "system_instruction": "Corelate data from pmc_open_access_commercial.articles and raw_embase.xml_full_data to find relevant answers and state citations as sources.",
+  "sources": [
+    {
+      "project_id": "bigquery-public-data",
+      "dataset_id": "pmc_open_access_commercial",
+      "table_id": "articles"
+    },
+    {
+      "project_id": "prj-psopfizer-data",
+      "dataset_id": "raw_embase",
+      "table_id": "xml_full_data"
+    }
+  ]
+}

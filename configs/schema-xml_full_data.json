@@ -1,0 +1,432 @@
+[
+  {
+    "fields": [
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "_day",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_month",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_year",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "ait_date_delivered",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "_day",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_month",
+            "type": "INTEGER"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_year",
+            "type": "INTEGER"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "ait_date_sort",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "mode": "NULLABLE",
+            "name": "_stage",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_state",
+            "type": "STRING"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "_type",
+            "type": "STRING"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "ait_status",
+        "type": "RECORD"
+      }
+    ],
+    "mode": "NULLABLE",
+    "name": "ait_process_info",
+    "type": "RECORD"
+  },
+  {
+    "fields": [
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_original",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_xml_lang",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "ce_para",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "abstract",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "abstracts",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_seq",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "ce_given_name",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "ce_indexed_name",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "ce_initials",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "ce_surname",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "author",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "author_group",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_xml_lang",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "abstract_language",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "mode": "REPEATED",
+                    "name": "author_keyword",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "author_keywords",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_xml_lang",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "citation_language",
+                "type": "RECORD"
+              },
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_code",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "citation_type",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "citation_info",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_VALUE",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_original",
+                    "type": "STRING"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_xml_lang",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "titletext",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "citation_title",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "_country",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "_type",
+                "type": "STRING"
+              },
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_first",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_last",
+                    "type": "INTEGER"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "publicationyear",
+                "type": "RECORD"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "sourcetitle",
+                "type": "STRING"
+              },
+              {
+                "fields": [
+                  {
+                    "fields": [
+                      {
+                        "mode": "NULLABLE",
+                        "name": "_first",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "mode": "NULLABLE",
+                        "name": "_last",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "NULLABLE",
+                    "name": "pagerange",
+                    "type": "RECORD"
+                  },
+                  {
+                    "fields": [
+                      {
+                        "mode": "NULLABLE",
+                        "name": "_issue",
+                        "type": "INTEGER"
+                      },
+                      {
+                        "mode": "NULLABLE",
+                        "name": "_volume",
+                        "type": "INTEGER"
+                      }
+                    ],
+                    "mode": "NULLABLE",
+                    "name": "voliss",
+                    "type": "RECORD"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "volisspag",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "source",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "head",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "_VALUE",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "_type",
+                "type": "STRING"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "copyright",
+            "type": "RECORD"
+          },
+          {
+            "mode": "NULLABLE",
+            "name": "dbcollection",
+            "type": "STRING"
+          },
+          {
+            "fields": [
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_day",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_month",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_year",
+                    "type": "INTEGER"
+                  }
+                ],
+                "mode": "NULLABLE",
+                "name": "date_loaded",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "history",
+            "type": "RECORD"
+          },
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "ce_doi",
+                "type": "STRING"
+              },
+              {
+                "mode": "NULLABLE",
+                "name": "ce_pii",
+                "type": "STRING"
+              },
+              {
+                "fields": [
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_VALUE",
+                    "type": "INTEGER"
+                  },
+                  {
+                    "mode": "NULLABLE",
+                    "name": "_idtype",
+                    "type": "STRING"
+                  }
+                ],
+                "mode": "REPEATED",
+                "name": "itemid",
+                "type": "RECORD"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "itemidlist",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "item_info",
+        "type": "RECORD"
+      },
+      {
+        "fields": [
+          {
+            "fields": [
+              {
+                "mode": "NULLABLE",
+                "name": "_refcount",
+                "type": "INTEGER"
+              }
+            ],
+            "mode": "NULLABLE",
+            "name": "bibliography",
+            "type": "RECORD"
+          }
+        ],
+        "mode": "NULLABLE",
+        "name": "tail",
+        "type": "RECORD"
+      }
+    ],
+    "mode": "NULLABLE",
+    "name": "bibrecord",
+    "type": "RECORD"
+  }
+]

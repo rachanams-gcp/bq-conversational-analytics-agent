@@ -1,0 +1,24 @@
+{
+  "protocolVersion": "0.3",
+  "name": "pso-ca-demo-v2-demo",
+  "description": "Demo assistant to scientists, providing answers based on PMC open access and EMBASE datasets.",
+  "url": "https://geminidataanalytics.googleapis.com/v1alpha/projects/eng-handbook-499201-k6/locations/global/dataAgents/pso-ca-demo-v2-demo",
+  "version": "1.0.0",
+  "capabilities": {},
+  "skills": [
+    {
+      "id": "data-analysis",
+      "name": "Data Analysis",
+      "description": "Demo assistant to scientists, providing answers based on PMC open access and EMBASE datasets.",
+      "tags": [
+        "data-analysis"
+      ]
+    }
+  ],
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ]
+}
